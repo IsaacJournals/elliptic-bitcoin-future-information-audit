@@ -1,0 +1,22 @@
+{
+ "title": "Code and result tables for: Future information in the Elliptic Bitcoin data and its effect on graph models and tree ensembles for illicit transaction detection",
+ "upload_type": "software",
+ "description": "<p>Python code, a Colab notebook, and all result tables of the study. The Elliptic data are not included; they must be downloaded from the owner.</p>",
+ "creators": [
+  {
+   "name": "Isaac, R. Augustian",
+   "affiliation": "Saveetha Engineering College, Chennai, India",
+   "orcid": "0009-0004-6479-6885"
+  }
+ ],
+ "license": "MIT",
+ "access_right": "open",
+ "keywords": [
+  "anti-money laundering",
+  "data leakage",
+  "Elliptic dataset",
+  "graph transformer",
+  "gradient boosting",
+  "temporal evaluation"
+ ]
+}

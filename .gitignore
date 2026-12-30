@@ -1,0 +1,6 @@
+elliptic_output/
+data/
+*.parquet
+*.npz
+*.pt
+__pycache__/

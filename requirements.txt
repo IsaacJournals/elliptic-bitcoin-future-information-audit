@@ -1,0 +1,12 @@
+# recorded in the run (results/config/environment.json); Python 3.13.18, CUDA 13.0
+torch==2.14.1
+numpy==2.4.6
+pandas==2.2.3
+xgboost==3.4.1
+# versions not recorded in the run
+scikit-learn
+scipy
+statsmodels
+networkx
+pyarrow
+kagglehub
